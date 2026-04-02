@@ -1,0 +1,1395 @@
+[
+  {
+    "userId": "4a98b38c-586f-4720-8238-9616f0974837",
+    "careers": [
+      {
+        "id": "data-scientist",
+        "title": "Data Scientist",
+        "icon": "📊",
+        "description": "Analyze complex data to extract insights and build predictive models.",
+        "requiredSkills": [
+          "Python",
+          "Machine Learning",
+          "Statistics",
+          "Data Analysis",
+          "SQL"
+        ],
+        "bonusSkills": [
+          "Deep Learning",
+          "TensorFlow",
+          "PyTorch",
+          "Big Data",
+          "Visualization"
+        ],
+        "relevantBranches": [
+          "Computer Science",
+          "Mathematics",
+          "Statistics",
+          "Electronics"
+        ],
+        "relevantInterests": [
+          "AI",
+          "Data",
+          "Research",
+          "Mathematics",
+          "Analytics"
+        ],
+        "demandScore": 92,
+        "avgSalary": "₹10–30 LPA",
+        "growthRate": 0.22,
+        "certifications": [
+          "TensorFlow",
+          "IBM Data Science",
+          "Google Data Analytics"
+        ],
+        "matchScore": 48,
+        "skillGaps": [
+          {
+            "skill": "Statistics",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "Data Analysis",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "Deep Learning",
+            "priority": "Medium",
+            "category": "Bonus"
+          },
+          {
+            "skill": "TensorFlow",
+            "priority": "Medium",
+            "category": "Bonus"
+          },
+          {
+            "skill": "PyTorch",
+            "priority": "Medium",
+            "category": "Bonus"
+          }
+        ],
+        "reasoning": [
+          "Your skills (Python, Machine Learning, SQL) strongly align with this role.",
+          "Having 1 project(s) gives you hands-on credibility.",
+          "Consistent study habits (4h/day) support fast skill growth."
+        ]
+      },
+      {
+        "id": "ml-engineer",
+        "title": "ML Engineer",
+        "icon": "🤖",
+        "description": "Build production machine learning systems and MLOps pipelines.",
+        "requiredSkills": [
+          "Python",
+          "Machine Learning",
+          "Deep Learning",
+          "MLOps",
+          "Math"
+        ],
+        "bonusSkills": [
+          "Docker",
+          "Kubernetes",
+          "TensorFlow",
+          "PyTorch",
+          "Data Engineering"
+        ],
+        "relevantBranches": [
+          "Computer Science",
+          "Mathematics",
+          "Electronics",
+          "Physics"
+        ],
+        "relevantInterests": [
+          "AI",
+          "Research",
+          "Data",
+          "Automation",
+          "Mathematics"
+        ],
+        "demandScore": 93,
+        "avgSalary": "₹12–35 LPA",
+        "growthRate": 0.3,
+        "certifications": [
+          "TensorFlow",
+          "Deep Learning Specialization",
+          "AWS ML"
+        ],
+        "matchScore": 42,
+        "skillGaps": [
+          {
+            "skill": "Deep Learning",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "MLOps",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "Math",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "Docker",
+            "priority": "Medium",
+            "category": "Bonus"
+          },
+          {
+            "skill": "Kubernetes",
+            "priority": "Medium",
+            "category": "Bonus"
+          },
+          {
+            "skill": "TensorFlow",
+            "priority": "Medium",
+            "category": "Bonus"
+          }
+        ],
+        "reasoning": [
+          "Your skills (Python, Machine Learning) strongly align with this role.",
+          "Having 1 project(s) gives you hands-on credibility.",
+          "Consistent study habits (4h/day) support fast skill growth."
+        ]
+      },
+      {
+        "id": "business-analyst",
+        "title": "Business Analyst",
+        "icon": "📈",
+        "description": "Bridge business needs with technical solutions through data and process analysis.",
+        "requiredSkills": [
+          "Data Analysis",
+          "SQL",
+          "Communication",
+          "Excel",
+          "Requirements Gathering"
+        ],
+        "bonusSkills": [
+          "Power BI",
+          "Tableau",
+          "Python",
+          "Agile",
+          "Process Mapping"
+        ],
+        "relevantBranches": [
+          "Business",
+          "Computer Science",
+          "Management",
+          "Economics"
+        ],
+        "relevantInterests": [
+          "Business",
+          "Analytics",
+          "Data",
+          "Strategy",
+          "Finance"
+        ],
+        "demandScore": 82,
+        "avgSalary": "₹6–18 LPA",
+        "growthRate": 0.13,
+        "certifications": [
+          "CBAP",
+          "PMI-PBA",
+          "Power BI",
+          "Tableau"
+        ],
+        "matchScore": 38,
+        "skillGaps": [
+          {
+            "skill": "Data Analysis",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "Communication",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "Excel",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "Requirements Gathering",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "Power BI",
+            "priority": "Medium",
+            "category": "Bonus"
+          },
+          {
+            "skill": "Tableau",
+            "priority": "Medium",
+            "category": "Bonus"
+          }
+        ],
+        "reasoning": [
+          "Your skills (SQL) strongly align with this role.",
+          "Having 1 project(s) gives you hands-on credibility.",
+          "Consistent study habits (4h/day) support fast skill growth."
+        ]
+      }
+    ],
+    "growth": [
+      {
+        "month": "M1",
+        "score": 35
+      },
+      {
+        "month": "M2",
+        "score": 41
+      },
+      {
+        "month": "M3",
+        "score": 47
+      },
+      {
+        "month": "M4",
+        "score": 53
+      },
+      {
+        "month": "M5",
+        "score": 59
+      },
+      {
+        "month": "M6",
+        "score": 65
+      },
+      {
+        "month": "M7",
+        "score": 71
+      },
+      {
+        "month": "M8",
+        "score": 77
+      },
+      {
+        "month": "M9",
+        "score": 83
+      },
+      {
+        "month": "M10",
+        "score": 89
+      },
+      {
+        "month": "M11",
+        "score": 95
+      },
+      {
+        "month": "M12",
+        "score": 100
+      }
+    ],
+    "generatedAt": "2026-04-01T10:26:26.334Z",
+    "createdAt": "2026-04-01T10:26:26.335Z"
+  },
+  {
+    "userId": "6aaa771a-e096-4639-a2c1-ab685b32e8d7",
+    "careers": [
+      {
+        "id": "data-scientist",
+        "title": "Data Scientist",
+        "icon": "📊",
+        "description": "Analyze complex data to extract insights and build predictive models.",
+        "requiredSkills": [
+          "Python",
+          "Machine Learning",
+          "Statistics",
+          "Data Analysis",
+          "SQL"
+        ],
+        "bonusSkills": [
+          "Deep Learning",
+          "TensorFlow",
+          "PyTorch",
+          "Big Data",
+          "Visualization"
+        ],
+        "relevantBranches": [
+          "Computer Science",
+          "Mathematics",
+          "Statistics",
+          "Electronics"
+        ],
+        "relevantInterests": [
+          "AI",
+          "Data",
+          "Research",
+          "Mathematics",
+          "Analytics"
+        ],
+        "demandScore": 92,
+        "avgSalary": "₹10–30 LPA",
+        "growthRate": 0.22,
+        "certifications": [
+          "TensorFlow",
+          "IBM Data Science",
+          "Google Data Analytics"
+        ],
+        "matchScore": 44,
+        "skillGaps": [
+          {
+            "skill": "Machine Learning",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "Statistics",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "Data Analysis",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "SQL",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "Deep Learning",
+            "priority": "Medium",
+            "category": "Bonus"
+          },
+          {
+            "skill": "TensorFlow",
+            "priority": "Medium",
+            "category": "Bonus"
+          },
+          {
+            "skill": "PyTorch",
+            "priority": "Medium",
+            "category": "Bonus"
+          }
+        ],
+        "reasoning": [
+          "Your skills (Python) strongly align with this role.",
+          "Your interests align with the day-to-day work of a Data Scientist.",
+          "Having 1 project(s) gives you hands-on credibility."
+        ]
+      },
+      {
+        "id": "ml-engineer",
+        "title": "ML Engineer",
+        "icon": "🤖",
+        "description": "Build production machine learning systems and MLOps pipelines.",
+        "requiredSkills": [
+          "Python",
+          "Machine Learning",
+          "Deep Learning",
+          "MLOps",
+          "Math"
+        ],
+        "bonusSkills": [
+          "Docker",
+          "Kubernetes",
+          "TensorFlow",
+          "PyTorch",
+          "Data Engineering"
+        ],
+        "relevantBranches": [
+          "Computer Science",
+          "Mathematics",
+          "Electronics",
+          "Physics"
+        ],
+        "relevantInterests": [
+          "AI",
+          "Research",
+          "Data",
+          "Automation",
+          "Mathematics"
+        ],
+        "demandScore": 93,
+        "avgSalary": "₹12–35 LPA",
+        "growthRate": 0.3,
+        "certifications": [
+          "TensorFlow",
+          "Deep Learning Specialization",
+          "AWS ML"
+        ],
+        "matchScore": 44,
+        "skillGaps": [
+          {
+            "skill": "Machine Learning",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "Deep Learning",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "MLOps",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "Math",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "Docker",
+            "priority": "Medium",
+            "category": "Bonus"
+          },
+          {
+            "skill": "Kubernetes",
+            "priority": "Medium",
+            "category": "Bonus"
+          },
+          {
+            "skill": "TensorFlow",
+            "priority": "Medium",
+            "category": "Bonus"
+          }
+        ],
+        "reasoning": [
+          "Your skills (Python) strongly align with this role.",
+          "Your interests align with the day-to-day work of a ML Engineer.",
+          "Having 1 project(s) gives you hands-on credibility."
+        ]
+      },
+      {
+        "id": "software-engineer",
+        "title": "Software Engineer",
+        "icon": "💻",
+        "description": "Design, develop, and maintain software systems and applications.",
+        "requiredSkills": [
+          "Programming",
+          "Data Structures",
+          "Algorithms",
+          "Problem Solving",
+          "Git"
+        ],
+        "bonusSkills": [
+          "System Design",
+          "Cloud",
+          "Docker",
+          "Kubernetes",
+          "Testing"
+        ],
+        "relevantBranches": [
+          "Computer Science",
+          "Information Technology",
+          "Electronics"
+        ],
+        "relevantInterests": [
+          "Technology",
+          "Programming",
+          "AI",
+          "Web Development",
+          "Open Source"
+        ],
+        "demandScore": 95,
+        "avgSalary": "₹8–25 LPA",
+        "growthRate": 0.18,
+        "certifications": [
+          "AWS",
+          "Google Cloud",
+          "Microsoft Azure",
+          "Docker"
+        ],
+        "matchScore": 33,
+        "skillGaps": [
+          {
+            "skill": "Programming",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "Data Structures",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "Algorithms",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "Problem Solving",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "Git",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "System Design",
+            "priority": "Medium",
+            "category": "Bonus"
+          },
+          {
+            "skill": "Cloud",
+            "priority": "Medium",
+            "category": "Bonus"
+          },
+          {
+            "skill": "Docker",
+            "priority": "Medium",
+            "category": "Bonus"
+          }
+        ],
+        "reasoning": [
+          "Your interests align with the day-to-day work of a Software Engineer.",
+          "Having 1 project(s) gives you hands-on credibility."
+        ]
+      }
+    ],
+    "growth": [
+      {
+        "month": "M1",
+        "score": 19
+      },
+      {
+        "month": "M2",
+        "score": 22
+      },
+      {
+        "month": "M3",
+        "score": 25
+      },
+      {
+        "month": "M4",
+        "score": 28
+      },
+      {
+        "month": "M5",
+        "score": 31
+      },
+      {
+        "month": "M6",
+        "score": 34
+      },
+      {
+        "month": "M7",
+        "score": 37
+      },
+      {
+        "month": "M8",
+        "score": 40
+      },
+      {
+        "month": "M9",
+        "score": 43
+      },
+      {
+        "month": "M10",
+        "score": 46
+      },
+      {
+        "month": "M11",
+        "score": 49
+      },
+      {
+        "month": "M12",
+        "score": 52
+      }
+    ],
+    "generatedAt": "2026-04-01T10:29:28.128Z",
+    "createdAt": "2026-04-01T10:29:28.129Z"
+  },
+  {
+    "userId": "sess_xd4q2j6neysmng8efo3",
+    "careers": [
+      {
+        "id": "data-scientist",
+        "title": "Data Scientist",
+        "icon": "📊",
+        "description": "Analyze complex data to extract insights and build predictive models.",
+        "requiredSkills": [
+          "Python",
+          "Machine Learning",
+          "Statistics",
+          "Data Analysis",
+          "SQL"
+        ],
+        "bonusSkills": [
+          "Deep Learning",
+          "TensorFlow",
+          "PyTorch",
+          "Big Data",
+          "Visualization"
+        ],
+        "relevantBranches": [
+          "Computer Science",
+          "Mathematics",
+          "Statistics",
+          "Electronics"
+        ],
+        "relevantInterests": [
+          "AI",
+          "Data",
+          "Research",
+          "Mathematics",
+          "Analytics"
+        ],
+        "demandScore": 92,
+        "avgSalary": "₹10–30 LPA",
+        "growthRate": 0.22,
+        "certifications": [
+          "TensorFlow",
+          "IBM Data Science",
+          "Google Data Analytics"
+        ],
+        "matchScore": 57,
+        "skillGaps": [
+          {
+            "skill": "Deep Learning",
+            "priority": "Medium",
+            "category": "Bonus"
+          },
+          {
+            "skill": "PyTorch",
+            "priority": "Medium",
+            "category": "Bonus"
+          }
+        ],
+        "reasoning": [
+          "Your skills (Python, Machine Learning, Statistics) strongly align with this role.",
+          "Your interests align with the day-to-day work of a Data Scientist."
+        ]
+      },
+      {
+        "id": "ml-engineer",
+        "title": "ML Engineer",
+        "icon": "🤖",
+        "description": "Build production machine learning systems and MLOps pipelines.",
+        "requiredSkills": [
+          "Python",
+          "Machine Learning",
+          "Deep Learning",
+          "MLOps",
+          "Math"
+        ],
+        "bonusSkills": [
+          "Docker",
+          "Kubernetes",
+          "TensorFlow",
+          "PyTorch",
+          "Data Engineering"
+        ],
+        "relevantBranches": [
+          "Computer Science",
+          "Mathematics",
+          "Electronics",
+          "Physics"
+        ],
+        "relevantInterests": [
+          "AI",
+          "Research",
+          "Data",
+          "Automation",
+          "Mathematics"
+        ],
+        "demandScore": 93,
+        "avgSalary": "₹12–35 LPA",
+        "growthRate": 0.3,
+        "certifications": [
+          "TensorFlow",
+          "Deep Learning Specialization",
+          "AWS ML"
+        ],
+        "matchScore": 45,
+        "skillGaps": [
+          {
+            "skill": "Deep Learning",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "MLOps",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "Docker",
+            "priority": "Medium",
+            "category": "Bonus"
+          },
+          {
+            "skill": "Kubernetes",
+            "priority": "Medium",
+            "category": "Bonus"
+          }
+        ],
+        "reasoning": [
+          "Your skills (Python, Machine Learning, Math) strongly align with this role.",
+          "Your interests align with the day-to-day work of a ML Engineer."
+        ]
+      },
+      {
+        "id": "business-analyst",
+        "title": "Business Analyst",
+        "icon": "📈",
+        "description": "Bridge business needs with technical solutions through data and process analysis.",
+        "requiredSkills": [
+          "Data Analysis",
+          "SQL",
+          "Communication",
+          "Excel",
+          "Requirements Gathering"
+        ],
+        "bonusSkills": [
+          "Power BI",
+          "Tableau",
+          "Python",
+          "Agile",
+          "Process Mapping"
+        ],
+        "relevantBranches": [
+          "Business",
+          "Computer Science",
+          "Management",
+          "Economics"
+        ],
+        "relevantInterests": [
+          "Business",
+          "Analytics",
+          "Data",
+          "Strategy",
+          "Finance"
+        ],
+        "demandScore": 82,
+        "avgSalary": "₹6–18 LPA",
+        "growthRate": 0.13,
+        "certifications": [
+          "CBAP",
+          "PMI-PBA",
+          "Power BI",
+          "Tableau"
+        ],
+        "matchScore": 36,
+        "skillGaps": [
+          {
+            "skill": "Communication",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "Excel",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "Requirements Gathering",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "Tableau",
+            "priority": "Medium",
+            "category": "Bonus"
+          }
+        ],
+        "reasoning": [
+          "Your skills (Data Analysis, SQL) strongly align with this role.",
+          "Your interests align with the day-to-day work of a Business Analyst."
+        ]
+      }
+    ],
+    "growth": [
+      {
+        "month": "M1",
+        "score": 37
+      },
+      {
+        "month": "M2",
+        "score": 40
+      },
+      {
+        "month": "M3",
+        "score": 43
+      },
+      {
+        "month": "M4",
+        "score": 46
+      },
+      {
+        "month": "M5",
+        "score": 49
+      },
+      {
+        "month": "M6",
+        "score": 52
+      },
+      {
+        "month": "M7",
+        "score": 55
+      },
+      {
+        "month": "M8",
+        "score": 58
+      },
+      {
+        "month": "M9",
+        "score": 61
+      },
+      {
+        "month": "M10",
+        "score": 64
+      },
+      {
+        "month": "M11",
+        "score": 67
+      },
+      {
+        "month": "M12",
+        "score": 70
+      }
+    ],
+    "generatedAt": "2026-04-01T17:56:12.966Z",
+    "createdAt": "2026-04-01T17:56:12.967Z"
+  },
+  {
+    "userId": "sess_27ofioof929mnge7dke",
+    "careers": [
+      {
+        "id": "full-stack-developer",
+        "title": "Full Stack Developer",
+        "icon": "🌐",
+        "description": "Build complete web applications from frontend to backend.",
+        "requiredSkills": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "React",
+          "Node.js"
+        ],
+        "bonusSkills": [
+          "TypeScript",
+          "GraphQL",
+          "MongoDB",
+          "PostgreSQL",
+          "REST APIs"
+        ],
+        "relevantBranches": [
+          "Computer Science",
+          "Information Technology"
+        ],
+        "relevantInterests": [
+          "Web Development",
+          "Programming",
+          "Technology",
+          "Design"
+        ],
+        "demandScore": 90,
+        "avgSalary": "₹6–22 LPA",
+        "growthRate": 0.17,
+        "certifications": [
+          "Meta Frontend",
+          "Node.js Certification",
+          "MongoDB"
+        ],
+        "matchScore": 60,
+        "skillGaps": [
+          {
+            "skill": "GraphQL",
+            "priority": "Medium",
+            "category": "Bonus"
+          },
+          {
+            "skill": "MongoDB",
+            "priority": "Medium",
+            "category": "Bonus"
+          }
+        ],
+        "reasoning": [
+          "Your skills (HTML, CSS, JavaScript) strongly align with this role.",
+          "Your interests align with the day-to-day work of a Full Stack Developer."
+        ]
+      },
+      {
+        "id": "mobile-developer",
+        "title": "Mobile App Developer",
+        "icon": "📱",
+        "description": "Build iOS and Android applications for millions of users.",
+        "requiredSkills": [
+          "React Native",
+          "Flutter",
+          "JavaScript",
+          "UI Design",
+          "APIs"
+        ],
+        "bonusSkills": [
+          "Kotlin",
+          "Swift",
+          "Firebase",
+          "App Store Optimization",
+          "Testing"
+        ],
+        "relevantBranches": [
+          "Computer Science",
+          "Information Technology"
+        ],
+        "relevantInterests": [
+          "Mobile",
+          "Web Development",
+          "Programming",
+          "Design"
+        ],
+        "demandScore": 85,
+        "avgSalary": "₹6–20 LPA",
+        "growthRate": 0.16,
+        "certifications": [
+          "Google Android",
+          "Apple Developer",
+          "Flutter Certified"
+        ],
+        "matchScore": 32,
+        "skillGaps": [
+          {
+            "skill": "Flutter",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "UI Design",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "APIs",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "Kotlin",
+            "priority": "Medium",
+            "category": "Bonus"
+          },
+          {
+            "skill": "Swift",
+            "priority": "Medium",
+            "category": "Bonus"
+          },
+          {
+            "skill": "Firebase",
+            "priority": "Medium",
+            "category": "Bonus"
+          }
+        ],
+        "reasoning": [
+          "Your skills (React Native, JavaScript) strongly align with this role.",
+          "Your interests align with the day-to-day work of a Mobile App Developer."
+        ]
+      },
+      {
+        "id": "software-engineer",
+        "title": "Software Engineer",
+        "icon": "💻",
+        "description": "Design, develop, and maintain software systems and applications.",
+        "requiredSkills": [
+          "Programming",
+          "Data Structures",
+          "Algorithms",
+          "Problem Solving",
+          "Git"
+        ],
+        "bonusSkills": [
+          "System Design",
+          "Cloud",
+          "Docker",
+          "Kubernetes",
+          "Testing"
+        ],
+        "relevantBranches": [
+          "Computer Science",
+          "Information Technology",
+          "Electronics"
+        ],
+        "relevantInterests": [
+          "Technology",
+          "Programming",
+          "AI",
+          "Web Development",
+          "Open Source"
+        ],
+        "demandScore": 95,
+        "avgSalary": "₹8–25 LPA",
+        "growthRate": 0.18,
+        "certifications": [
+          "AWS",
+          "Google Cloud",
+          "Microsoft Azure",
+          "Docker"
+        ],
+        "matchScore": 20,
+        "skillGaps": [
+          {
+            "skill": "Programming",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "Data Structures",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "Algorithms",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "Problem Solving",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "Git",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "System Design",
+            "priority": "Medium",
+            "category": "Bonus"
+          },
+          {
+            "skill": "Cloud",
+            "priority": "Medium",
+            "category": "Bonus"
+          },
+          {
+            "skill": "Docker",
+            "priority": "Medium",
+            "category": "Bonus"
+          }
+        ],
+        "reasoning": [
+          "Your interests align with the day-to-day work of a Software Engineer."
+        ]
+      }
+    ],
+    "growth": [
+      {
+        "month": "M1",
+        "score": 28
+      },
+      {
+        "month": "M2",
+        "score": 31
+      },
+      {
+        "month": "M3",
+        "score": 34
+      },
+      {
+        "month": "M4",
+        "score": 37
+      },
+      {
+        "month": "M5",
+        "score": 40
+      },
+      {
+        "month": "M6",
+        "score": 43
+      },
+      {
+        "month": "M7",
+        "score": 46
+      },
+      {
+        "month": "M8",
+        "score": 49
+      },
+      {
+        "month": "M9",
+        "score": 52
+      },
+      {
+        "month": "M10",
+        "score": 55
+      },
+      {
+        "month": "M11",
+        "score": 58
+      },
+      {
+        "month": "M12",
+        "score": 61
+      }
+    ],
+    "generatedAt": "2026-04-02T02:08:36.909Z",
+    "createdAt": "2026-04-02T02:08:36.909Z"
+  },
+  {
+    "userId": "sess_1yso5pf3m41mngex61r",
+    "careers": [
+      {
+        "id": "full-stack-developer",
+        "title": "Full Stack Developer",
+        "icon": "🌐",
+        "description": "Build complete web applications from frontend to backend.",
+        "requiredSkills": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "React",
+          "Node.js"
+        ],
+        "bonusSkills": [
+          "TypeScript",
+          "GraphQL",
+          "MongoDB",
+          "PostgreSQL",
+          "REST APIs"
+        ],
+        "relevantBranches": [
+          "Computer Science",
+          "Information Technology"
+        ],
+        "relevantInterests": [
+          "Web Development",
+          "Programming",
+          "Technology",
+          "Design"
+        ],
+        "demandScore": 90,
+        "avgSalary": "₹6–22 LPA",
+        "growthRate": 0.17,
+        "certifications": [
+          "Meta Frontend",
+          "Node.js Certification",
+          "MongoDB"
+        ],
+        "matchScore": 60,
+        "skillGaps": [
+          {
+            "skill": "GraphQL",
+            "priority": "Medium",
+            "category": "Bonus"
+          },
+          {
+            "skill": "MongoDB",
+            "priority": "Medium",
+            "category": "Bonus"
+          }
+        ],
+        "reasoning": [
+          "Your skills (HTML, CSS, JavaScript) strongly align with this role.",
+          "Your interests align with the day-to-day work of a Full Stack Developer."
+        ]
+      },
+      {
+        "id": "mobile-developer",
+        "title": "Mobile App Developer",
+        "icon": "📱",
+        "description": "Build iOS and Android applications for millions of users.",
+        "requiredSkills": [
+          "React Native",
+          "Flutter",
+          "JavaScript",
+          "UI Design",
+          "APIs"
+        ],
+        "bonusSkills": [
+          "Kotlin",
+          "Swift",
+          "Firebase",
+          "App Store Optimization",
+          "Testing"
+        ],
+        "relevantBranches": [
+          "Computer Science",
+          "Information Technology"
+        ],
+        "relevantInterests": [
+          "Mobile",
+          "Web Development",
+          "Programming",
+          "Design"
+        ],
+        "demandScore": 85,
+        "avgSalary": "₹6–20 LPA",
+        "growthRate": 0.16,
+        "certifications": [
+          "Google Android",
+          "Apple Developer",
+          "Flutter Certified"
+        ],
+        "matchScore": 32,
+        "skillGaps": [
+          {
+            "skill": "Flutter",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "UI Design",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "APIs",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "Kotlin",
+            "priority": "Medium",
+            "category": "Bonus"
+          },
+          {
+            "skill": "Swift",
+            "priority": "Medium",
+            "category": "Bonus"
+          },
+          {
+            "skill": "Firebase",
+            "priority": "Medium",
+            "category": "Bonus"
+          }
+        ],
+        "reasoning": [
+          "Your skills (React Native, JavaScript) strongly align with this role.",
+          "Your interests align with the day-to-day work of a Mobile App Developer."
+        ]
+      },
+      {
+        "id": "ui-ux-designer",
+        "title": "UI/UX Designer",
+        "icon": "🎨",
+        "description": "Create intuitive and visually appealing digital experiences.",
+        "requiredSkills": [
+          "Figma",
+          "Design Thinking",
+          "Prototyping",
+          "User Research",
+          "Wireframing"
+        ],
+        "bonusSkills": [
+          "HTML",
+          "CSS",
+          "Animation",
+          "Accessibility",
+          "Branding"
+        ],
+        "relevantBranches": [
+          "Design",
+          "Computer Science",
+          "Arts",
+          "Communication"
+        ],
+        "relevantInterests": [
+          "Design",
+          "Art",
+          "Technology",
+          "Psychology",
+          "Creativity"
+        ],
+        "demandScore": 80,
+        "avgSalary": "₹5–18 LPA",
+        "growthRate": 0.15,
+        "certifications": [
+          "Google UX Design",
+          "Figma Certified",
+          "Adobe Certified"
+        ],
+        "matchScore": 21,
+        "skillGaps": [
+          {
+            "skill": "Figma",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "Design Thinking",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "Prototyping",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "User Research",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "Wireframing",
+            "priority": "High",
+            "category": "Required"
+          },
+          {
+            "skill": "Animation",
+            "priority": "Medium",
+            "category": "Bonus"
+          }
+        ],
+        "reasoning": [
+          "Some foundational alignment detected. Building required skills will significantly improve this match."
+        ]
+      }
+    ],
+    "growth": [
+      {
+        "month": "M1",
+        "score": 28
+      },
+      {
+        "month": "M2",
+        "score": 31
+      },
+      {
+        "month": "M3",
+        "score": 34
+      },
+      {
+        "month": "M4",
+        "score": 37
+      },
+      {
+        "month": "M5",
+        "score": 40
+      },
+      {
+        "month": "M6",
+        "score": 43
+      },
+      {
+        "month": "M7",
+        "score": 46
+      },
+      {
+        "month": "M8",
+        "score": 49
+      },
+      {
+        "month": "M9",
+        "score": 52
+      },
+      {
+        "month": "M10",
+        "score": 55
+      },
+      {
+        "month": "M11",
+        "score": 58
+      },
+      {
+        "month": "M12",
+        "score": 61
+      }
+    ],
+    "generatedAt": "2026-04-02T02:08:31.938Z",
+    "createdAt": "2026-04-02T02:08:31.939Z"
+  }
+]

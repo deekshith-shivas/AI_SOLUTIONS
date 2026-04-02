@@ -1,0 +1,79 @@
+[
+  {
+    "id": "4a98b38c-586f-4720-8238-9616f0974837",
+    "name": "Arjun Sharma",
+    "email": "arjun@test.com",
+    "password": "$2a$10$onv8w3ivTVgaSnXRbLf9IOol9em47AfvNdJQr8K5b9M5XVftEMp/i",
+    "createdAt": "2026-04-01T08:17:15.267Z"
+  },
+  {
+    "id": "6aaa771a-e096-4639-a2c1-ab685b32e8d7",
+    "name": "gurunandan",
+    "email": "guru@gmail.com",
+    "password": "$2a$10$4SuApTxrKEJiP4oqYFREYufP1WMReazTE/xJVD5g5/AGyMMem9czm",
+    "createdAt": "2026-04-01T08:25:38.110Z"
+  },
+  {
+    "id": "86cad4e7-cdaa-4b37-8fda-021f7f67563f",
+    "name": "guru",
+    "email": "gurun@gmail.com",
+    "password": "$2a$10$aOxcl5mFHsqaSUhvM7EALOKrokPN7ogcYOvz/Bdjx9TKDZChK1BJK",
+    "createdAt": "2026-04-01T10:47:30.296Z"
+  },
+  {
+    "id": "e59ac7e3-fab6-4e86-88f5-9de68e375d7a",
+    "name": "Test User",
+    "email": "testuser999@test.com",
+    "password": "$2a$10$fnYTzwE10uUB2bAzRSOpCO0UnWCCpH/Q4ozK7BiqhlxzdbMyx17d.",
+    "createdAt": "2026-04-01T14:55:05.621Z"
+  },
+  {
+    "id": "1a8c9728-56ca-4b87-9396-13e9075667bd",
+    "name": "Alex Student",
+    "email": "alex.student@test.com",
+    "password": "$2a$10$531QXiFeyvEO33UG0mBcNevslM3GSvNR.6npFvkc4ngGTbTnd/Yp6",
+    "createdAt": "2026-04-01T15:49:09.525Z"
+  },
+  {
+    "id": "25e5b765-1228-40de-8c56-0f185d1de82a",
+    "name": "Test User",
+    "email": "test@example.com",
+    "password": "$2a$10$r8D4siZBx7dnMPH5oxNhQuufHQhKCg8tUMoJ5N4lVOtgwILJeHvWq",
+    "createdAt": "2026-04-01T22:56:09.764Z"
+  },
+  {
+    "id": "71ac1bff-055d-4e4f-93bb-a8eba77754ee",
+    "name": "Deekshith",
+    "email": "deekshithreddy371@gmail.com",
+    "password": "$2a$10$ZfDMxMwaniRUijA8SB/m7evFg8FeXMjkA5T0JHCg.c7mAgp.eUYLi",
+    "createdAt": "2026-04-01T23:10:26.430Z"
+  },
+  {
+    "id": "6bff5b36-e91a-48db-b2f0-3d731c501e37",
+    "name": "Test User",
+    "email": "test_user_2@example.com",
+    "password": "$2a$10$UWOfloXFdMWhlMoHXesUT.saeT874DvKFUQQkdVKJa7K/oVbA0ex2",
+    "createdAt": "2026-04-01T23:18:48.585Z"
+  },
+  {
+    "id": "28c39da2-f232-42da-b142-1dd5fa64ff33",
+    "name": "Shivaas",
+    "email": "deekshithreddy@gmail.com",
+    "password": "$2a$10$6HbxP9tj8WPZOB9VMFFeJet7viJ0Y.v9WonQpQ1OFjPkfcYF7RsSi",
+    "createdAt": "2026-04-02T00:38:01.161Z"
+  },
+  {
+    "id": "32d1dcbc-657b-47b7-baf7-9f1cfddefe1d",
+    "name": "naveen",
+    "email": "naveenpvg38@gmail.com",
+    "password": "$2a$10$jnd1/KGarqF9Pym/3ioCWOxrEZmfISBRryxHCvaW6rZ3ZAex3OvFW",
+    "createdAt": "2026-04-02T00:55:11.603Z"
+  },
+  {
+    "id": "c9a5118c-a33a-47e2-bc84-8d4a4408a2ec",
+    "name": "sumit",
+    "email": "abc@gamil.com",
+    "password": "$2a$10$Q3Xk.0urVwG0clP9FBJ4j.9yewhr3NoZIvce03AB7XxHEur1VPK8m",
+    "createdAt": "2026-04-02T01:11:24.867Z"
+  }
+]

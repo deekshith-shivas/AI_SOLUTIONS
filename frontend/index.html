@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Career Guide — AI Career Advisor</title>
+    <meta name="description" content="Your AI-powered career companion. Get personalised predictions, skill gap analysis, roadmaps and what-if simulations to plan your dream career." />
+    <meta name="keywords" content="career guide, AI career prediction, skill gap analysis, career planning, roadmap" />
+    <script>
+      // Prevent theme flash
+      (function() {
+        const t = localStorage.getItem('fs_theme') || 'dark';
+        document.documentElement.setAttribute('data-theme', t);
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

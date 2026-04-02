@@ -1,0 +1,159 @@
+[
+  {
+    "userId": "4a98b38c-586f-4720-8238-9616f0974837",
+    "name": "Arjun Sharma",
+    "education": "B.Tech / B.E.",
+    "branch": "Computer Science",
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "SQL"
+    ],
+    "interests": [],
+    "certifications": [
+      "Google Analytics"
+    ],
+    "projects": [
+      "Sentiment analysis ML model"
+    ],
+    "careerGoal": "Data Scientist",
+    "studyHours": 4,
+    "financialHabits": "",
+    "updatedAt": "2026-04-01T08:18:44.400Z",
+    "createdAt": "2026-04-01T08:18:44.400Z"
+  },
+  {
+    "userId": "6aaa771a-e096-4639-a2c1-ab685b32e8d7",
+    "name": "gurunandan",
+    "education": "BCA",
+    "branch": "Computer Science",
+    "skills": [
+      "python",
+      "java"
+    ],
+    "interests": [
+      "AI / Machine Learning"
+    ],
+    "certifications": [
+      "AWS",
+      "python",
+      "c"
+    ],
+    "projects": [
+      "python project"
+    ],
+    "careerGoal": "Data Scientist",
+    "studyHours": 2,
+    "financialHabits": "i save 20% of my income",
+    "updatedAt": "2026-04-01T08:27:54.355Z",
+    "createdAt": "2026-04-01T08:27:54.355Z"
+  },
+  {
+    "userId": "1a8c9728-56ca-4b87-9396-13e9075667bd",
+    "name": "Alex Student",
+    "education": "BCA",
+    "branch": "Computer Science",
+    "skills": [
+      "python"
+    ],
+    "interests": [
+      "AI / Machine Learning",
+      "Cloud Computing"
+    ],
+    "certifications": [],
+    "projects": [],
+    "careerGoal": "AI and ML",
+    "studyHours": 1,
+    "financialHabits": "",
+    "updatedAt": "2026-04-01T15:59:30.038Z",
+    "createdAt": "2026-04-01T15:59:30.038Z"
+  },
+  {
+    "userId": "test-sess-123",
+    "name": "Guru",
+    "education": "B.Tech",
+    "branch": "Computer Science",
+    "skills": [
+      "Python",
+      "React"
+    ],
+    "interests": [
+      "AI / Machine Learning"
+    ],
+    "certifications": [],
+    "projects": [],
+    "careerGoal": "ML Engineer",
+    "studyHours": 4,
+    "financialHabits": "",
+    "updatedAt": "2026-04-01T16:05:06.726Z",
+    "createdAt": "2026-04-01T16:05:06.726Z"
+  },
+  {
+    "userId": "sess_xd4q2j6neysmng8efo3",
+    "name": "Naveen",
+    "education": "BCA",
+    "branch": "Data Science",
+    "skills": [
+      "Networking",
+      "Linux",
+      "Ethical Hacking",
+      "Python",
+      "Security+"
+    ],
+    "interests": [
+      "Cybersecurity"
+    ],
+    "certifications": [],
+    "projects": [],
+    "careerGoal": "",
+    "studyHours": 4,
+    "financialHabits": "",
+    "updatedAt": "2026-04-01T18:18:21.639Z"
+  },
+  {
+    "userId": "sess_27ofioof929mnge7dke",
+    "name": "Shivaas",
+    "education": "BCA",
+    "branch": "Information Technology",
+    "skills": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "HTML/CSS",
+      "TypeScript"
+    ],
+    "interests": [
+      "Web Development"
+    ],
+    "certifications": [
+      "Meta Front-End Developer"
+    ],
+    "projects": [],
+    "careerGoal": "Full Stack Developer",
+    "studyHours": 2,
+    "financialHabits": "",
+    "updatedAt": "2026-04-02T00:38:44.390Z"
+  },
+  {
+    "userId": "sess_1yso5pf3m41mngex61r",
+    "name": "sumit",
+    "education": "BCA",
+    "branch": "Computer Science",
+    "skills": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "HTML/CSS",
+      "TypeScript"
+    ],
+    "interests": [
+      "Web Development"
+    ],
+    "certifications": [],
+    "projects": [],
+    "careerGoal": "Full Stack Developer",
+    "studyHours": 2,
+    "financialHabits": "",
+    "updatedAt": "2026-04-02T01:14:01.422Z"
+  }
+]
